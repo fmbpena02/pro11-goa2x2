@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRO 11 Attrition Quota - GOA</title>
+  <style>
+    :root {
+      --pnp-blue: #0038a8;
+      --pnp-blue-light: #1e5bd8;
+      --pnp-red: #ce1126;
+      --pnp-gold: #fcd116;
+      --bg: #f4f6fb;
+      --card: #ffffff;
+      --text: #1a1a1a;
+    }
+
+    body.dark {
+      --bg: #0b1020;
+      --card: #121a2f;
+      --text: #e6edf3;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top, var(--pnp-blue), #020617);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text);
+    }
+
+    .container {
+      background: var(--card);
+      max-width: 960px;
+      width: 95%;
+      padding: 2.8rem;
+      border-radius: 24px;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.35);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .container::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, transparent, rgba(0,56,168,0.08), transparent);
+      pointer-events: none;
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 1.9rem;
+      color: var(--pnp-blue);
+      letter-spacing: 1.2px;
+      text-align: center;
+    }
+
+    .subtitle {
+      font-size: 0.95rem;
+      margin-bottom: 2rem;
+      text-align: center;
+      opacity: 0.85;
+    }
+
+    /* Dark mode toggle – side placement */
+    .toggle {
+      position: absolute;
+      top: 22px;
+      right: 22px;
+    }
+
+    .toggle button {
+      background: linear-gradient(135deg, var(--pnp-blue), var(--pnp-blue-light));
+      border: none;
+      padding: 0.55rem 1.1rem;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 600;
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .toggle button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(0,0,0,0.35);
+    }
+
+    .notice {
+      background: rgba(252, 209, 22, 0.12);
+      border-left: 6px solid var(--pnp-gold);
+      padding: 1.1rem 1.3rem;
+      margin-bottom: 2.2rem;
+      font-size: 0.9rem;
+      border-radius: 10px;
+    }
+
+    .buttons {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 1.1rem;
+      margin-bottom: 2.4rem;
+    }
+
+    .buttons a {
+      text-decoration: none;
+    }
+
+    /* Clean blue buttons */
+    .btn {
+      padding: 0.95rem 1rem;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--pnp-blue), var(--pnp-blue-light));
+      color: #fff;
+      font-weight: 600;
+      letter-spacing: 1.1px;
+      text-align: center;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.3);
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 36px rgba(0,0,0,0.45);
+      background: linear-gradient(135deg, #002f8f, #245fe0);
+    }
+
+    .btn.gold {
+      background: linear-gradient(135deg, var(--pnp-gold), #d4af37);
+      color: #1a1a1a;
+    }
+
+    .motivation {
+      margin-top: 2.4rem;
+      padding-top: 1.8rem;
+      border-top: 2px dashed var(--pnp-blue);
+      font-size: 0.95rem;
+      text-align: center;
+      line-height: 1.6;
+    }
+
+    .motivation strong {
+      color: var(--pnp-red);
+    }
+
+    footer {
+      margin-top: 1.8rem;
+      font-size: 0.8rem;
+      opacity: 0.8;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 1.5rem; }
+      .container { padding: 2rem 1.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="toggle">
+      <button onclick="toggleDark()">Dark Mode</button>
+    </div>
+
+    <h1>PRO 11 Attrition Quota – GOA<br/>2x2 PICTURE SOFT COPY EDIT</h1>
+    <p class="subtitle">Official Google Drive Access</p>
+
+    <div class="notice">
+      <strong>Important Notice:</strong><br />
+      Ang placement sa mga pictures <em>dili gyud eksakto ug tarong pagkahan-ay</em>.<br />
+      <strong>So need ninyo pangitaon ang inyong mga picture sa Google Drive kay wala na naka-arrange.</strong>
+    </div>
+
+    <div class="buttons">
+      <a href="https://drive.google.com/drive/folders/1g7irZs8IMSx6tpl0FxxqVMoaTmcOdio1?usp=sharing" target="_blank"><div class="btn">ALPHA</div></a>
+      <a href="https://drive.google.com/drive/folders/12R6oKoEGa7KC2VLHq2rly956gldx3OU_" target="_blank"><div class="btn">BRAVO</div></a>
+      <a href="https://drive.google.com/drive/folders/11Uu8MRNxeNif6qlwqTxgF7H41SkRHxZc?usp=sharing" target="_blank"><div class="btn">CHARLIE</div></a>
+      <a href="https://drive.google.com/drive/folders/1LeKqw23jmIDfikC-wH31Fmfg6ig_DcSw?usp=sharing" target="_blank"><div class="btn">DELTA</div></a>
+      <a href="https://drive.google.com/drive/folders/1VNF9XyOqpmgwshXO3Y-8tTjGYVQu9lEh?usp=sharing" target="_blank"><div class="btn">ECHO</div></a>
+      <a href="https://drive.google.com/drive/folders/11dqU9nxgKRdTyaJF0XJfUVlLFSi3NKER?usp=drive_link" target="_blank"><div class="btn">FOXTROT</div></a>
+      <a href="https://drive.google.com/drive/folders/1ixao8bJI4Bc5wVzN8UGURgT3NUrkYyPe?usp=sharing" target="_blank"><div class="btn">GOLF</div></a>
+      <a href="https://drive.google.com/drive/folders/1U2mAyOxP8_8zAZVNzAb509vZQrXJjoD4?usp=drive_link" target="_blank"><div class="btn">HOTEL</div></a>
+      <a href="https://drive.google.com/drive/folders/1TqBYPyIjFghAzK-1QQVNKMiUvychjywW?usp=sharing" target="_blank"><div class="btn">INDIA</div></a>
+      <a href="https://drive.google.com/drive/folders/1GE81HOrpqey348gGebH1fEveMqNod3qD?usp=drive_link" target="_blank"><div class="btn">JULIET</div></a>
+      <a href="https://drive.google.com/drive/folders/1lYMIRqw412E43h2A-v4Y348x2QodVC2B?usp=drive_link" target="_blank"><div class="btn">RANDOM</div></a>
+      <a href="https://drive.google.com/drive/folders/135H73kJ6dxB-o92dDvPdGL09yAeD_1Ta?usp=sharing" target="_blank"><div class="btn">LATEST (12-15-2025)</div></a>
+      <a href="https://forms.gle/FscrXm1YVMZQQotP6" target="_blank"><div class="btn gold">SUBMISSION</div></a>
+    </div>
+
+    <div class="buttons" style="margin-bottom:1.5rem">
+      <a href="https://www.facebook.com/markpena02" target="_blank"><div class="btn">CONTACT ME (FACEBOOK)</div></a>
+      <a href="https://invite.viber.com/?g2=AQAe%2BxXiBnEJLlWwuOuPCKNo7XJs4vzbiqZ6eJwLUAjhqYJakowE1wGyDAWZA20e" target="_blank"><div class="btn">VIBER</div></a>
+    </div>
+
+    <div class="motivation">
+      <p><strong>To all PNP Applicants:</strong><br />
+      Attrition is designed to filter the disciplined from the complacent.<br />
+      Stay sharp, follow protocol, and endure the process.<br />
+      Those who finish are those who truly deserve the uniform.<br /><br />
+      <em>Serbisyo • Disiplina • Integridad</em></p>
+    </div>
+
+    <footer>
+      PRO 11 • Philippine National Police
+    </footer>
+  </div>
+
+  <script>
+    function toggleDark() {
+      document.body.classList.toggle('dark');
+    }
+  </script>
+</body>
+</html>
